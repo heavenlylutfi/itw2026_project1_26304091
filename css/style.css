@@ -29,3 +29,10 @@ header{position:sticky;top:0;z-index:1;background:var(--teks);padding:1rem}
 /* Form kontak */
 form{display:grid;gap:.5rem;max-width:32rem;margin-bottom:1.5rem}
 input:not(.buka),textarea{width:100%;padding:.7rem;border:2px solid var(--teks);border-radius:.4rem;font:inherit}
+
+/* Hamburger tanpa JavaScript */
+.buka{position:absolute;opacity:0}
+.burger{display:block;color:var(--putih);font-weight:600;cursor:pointer}
+.buka:focus-visible + .burger{outline:3px solid var(--kuning)}
+.menu{display:none;flex-direction:column;align-items:center;padding-top:1rem}
+.buka:checked ~ .menu{display:flex}

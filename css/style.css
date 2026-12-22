@@ -25,3 +25,7 @@ header{position:sticky;top:0;z-index:1;background:var(--teks);padding:1rem}
 .karya img{width:100%;border-radius:.6rem;margin-bottom:.75rem}
 .skill{display:flex;flex-wrap:wrap;gap:.75rem;list-style:none}
 .skill li{border:2px solid var(--teks);border-radius:2rem;padding:.4rem 1.1rem;font-weight:600}
+
+/* Form kontak */
+form{display:grid;gap:.5rem;max-width:32rem;margin-bottom:1.5rem}
+input:not(.buka),textarea{width:100%;padding:.7rem;border:2px solid var(--teks);border-radius:.4rem;font:inherit}

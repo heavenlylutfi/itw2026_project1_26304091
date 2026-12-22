@@ -36,3 +36,15 @@ input:not(.buka),textarea{width:100%;padding:.7rem;border:2px solid var(--teks);
 .buka:focus-visible + .burger{outline:3px solid var(--kuning)}
 .menu{display:none;flex-direction:column;align-items:center;padding-top:1rem}
 .buka:checked ~ .menu{display:flex}
+
+/* Tablet */
+@media (min-width:640px){
+  .burger,.buka{display:none}
+  .menu{display:flex;flex-direction:row;padding-top:0}
+  .hero{flex-direction:row;align-items:center;justify-content:space-between}
+  .daftar{grid-template-columns:repeat(2,1fr)}
+}
+/* Desktop */
+@media (min-width:960px){
+  .daftar{grid-template-columns:repeat(3,1fr)}
+}

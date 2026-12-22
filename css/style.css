@@ -48,3 +48,14 @@ input:not(.buka),textarea{width:100%;padding:.7rem;border:2px solid var(--teks);
 @media (min-width:960px){
   .daftar{grid-template-columns:repeat(3,1fr)}
 }
+
+/* Transition dan animasi */
+.tombol,.menu a{transition:transform .2s,color .2s}
+.tombol:hover{transform:translateY(-3px)}
+.menu a:hover{color:var(--kuning)}
+.hero img{animation:muncul .8s ease-out}
+@keyframes muncul{from{opacity:0;transform:translateY(1.5rem)}}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{animation:none!important;transition:none!important}
+}

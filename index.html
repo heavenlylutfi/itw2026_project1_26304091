@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Portofolio Lutfi Kamu: profil, keahlian, karya, dan kontak.">
+  <meta name="description" content="Portofolio Mochammad Lutfi: profil, keahlian, karya, dan kontak.">
   <title>Portofolio Mochammad Lutfi</title>
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@800&amp;family=Figtree:wght@400;600&amp;display=swap">
@@ -26,49 +26,55 @@
 <main>
 <section id="hero" class="hero">
   <div>
-    <h1>Mochammad Lutfi</h1>
+    <h1>Mochammad <span>Lutfi</span></h1>
     <p>memandang dari langit</p>
     <a class="tombol" href="#projects">Lihat karya saya</a>
   </div>
-  <img src="img/foto.svg" alt="Foto Mochammad Lutfi" width="400" height="480">
+  <img src="img/lutfi.jpeg.jpeg" alt="Foto Mochammad Lutfi" width="400" height="400">
 </section>
 <section id="about">
   <h2>Tentang saya</h2>
-  <p>Saya Lutfi, mahasiswa di Universitas Pasundan. Tujuan saya adalah Menjadi programer.</p>
+  <p class="kotak">Saya Lutfi, mahasiswa di Universitas Pasundan. Tujuan saya adalah menjadi programmer.</p>
 </section>
 <section id="skills">
   <h2>Keahlian</h2>
-  <ul class="skill"><li>HTML</li><li>CSS</li><li>Keahlian lain</li></ul>
+  <ul class="skill"><li>HTML</li><li>CSS</li></ul>
 </section>
 <section id="projects">
   <h2>Karya</h2>
   <div class="daftar">
     <article class="karya">
-      <img src="img/karya1.svg" alt="Tampilan judul karya 1" width="480" height="300">
-      <h3>projek 1</h3>
-      <p>Deskripsi singkat</p>
-      <a href="https://github.com/USERNAME/REPO1">Buka karya 1</a>
+      <img src="img/karya1.svg" alt="Tampilan Projek 1" width="480" height="300">
+      <div class="isi">
+        <h3>Projek 1</h3>
+        <p>Deskripsi singkat</p>
+        <a href="https://github.com/USERNAME/REPO1">Lihat karya</a>
+      </div>
     </article>
     <article class="karya">
-      <img src="img/karya2.svg" alt="Tampilan judul karya 2" width="480" height="300">
-      <h3>projek 2</h3>
-      <p>Deskripsi singkat</p>
-      <a href="https://github.com/USERNAME/REPO2">Buka karya 2</a>
+      <img src="img/karya2.svg" alt="Tampilan Projek 2" width="480" height="300">
+      <div class="isi">
+        <h3>Projek 2</h3>
+        <p>Deskripsi singkat</p>
+        <a href="https://github.com/USERNAME/REPO2">Lihat karya</a>
+      </div>
     </article>
     <article class="karya">
-      <img src="img/karya3.svg" alt="Tampilan judul karya 3" width="480" height="300">
-      <h3>projek 3</h3>
-      <p>Deskripsi singkat</p>
-      <a href="https://github.com/heavenlylutfi/itw2026_project1_26304091">Buka karya 3</a>
+      <img src="img/karya3.svg" alt="Tampilan Website Portofolio" width="480" height="300">
+      <div class="isi">
+        <h3>Website Portofolio</h3>
+        <p>Website satu halaman dengan HTML dan CSS.</p>
+        <a href="https://github.com/heavenlylutfi/itw2026_project1_26304091">Lihat karya</a>
+      </div>
     </article>
   </div>
 </section>
 <section id="contact">
   <h2>Kontak</h2>
-  <form action="mailto:auralutfibdg@gmail.com" method="post" enctype="text/plain">
-    <label for="Lutfi">Lutfi</label>
-    <input type="text" id="Lutfi" name="Lutfi" required>
-    <label for="email">auralutfibdg@gmail.com</label>
+  <form class="kotak" action="mailto:auralutfibdg@gmail.com" method="post" enctype="text/plain">
+    <label for="nama">Nama</label>
+    <input type="text" id="nama" name="nama" required>
+    <label for="email">Email</label>
     <input type="email" id="email" name="email" required>
     <label for="pesan">Pesan</label>
     <textarea id="pesan" name="pesan" rows="5" required></textarea>

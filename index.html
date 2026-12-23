@@ -6,82 +6,108 @@
   <meta name="description" content="Portofolio Mochammad Lutfi: profil, keahlian, karya, dan kontak.">
   <title>Portofolio Mochammad Lutfi</title>
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@800&amp;family=Figtree:wght@400;600&amp;display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Sora:wght@400;600;800&amp;display=swap">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 <header>
-<nav aria-label="Utama">
-  <input type="checkbox" id="buka" class="buka">
-  <label for="buka" class="burger">☰ Menu</label>
-  <ul class="menu">
-    <li><a href="#hero">Beranda</a></li>
-    <li><a href="#about">Tentang</a></li>
-    <li><a href="#skills">Keahlian</a></li>
-    <li><a href="#projects">Karya</a></li>
-    <li><a href="#contact">Kontak</a></li>
-  </ul>
-</nav>
+  <nav aria-label="Utama">
+    <a class="logo" href="#hero">lutfi<span>.</span></a>
+    <input type="checkbox" id="buka" class="buka">
+    <label for="buka" class="burger">☰ Menu</label>
+    <ul class="menu">
+      <li><a href="#about">Tentang</a></li>
+      <li><a href="#skills">Keahlian</a></li>
+      <li><a href="#projects">Karya</a></li>
+      <li><a class="pil" href="#contact">Hubungi saya</a></li>
+    </ul>
+  </nav>
 </header>
 <main>
-<section id="hero" class="hero">
-  <div>
-    <h1>Mochammad <span>Lutfi</span></h1>
-    <p>memandang dari langit</p>
-    <a class="tombol" href="#projects">Lihat karya saya</a>
+  <section id="hero" class="hero">
+    <div class="teks">
+      <p class="label">Mahasiswa Universitas Pasundan</p>
+      <h1>Halo, saya Lutfi. Saya memandang dari <span>langit.</span></h1>
+      <p class="intro">Saya sedang belajar membuat website dan ingin menjadi programmer.</p>
+      <a class="tombol" href="#projects">Lihat karya</a>
+      <a class="tombol garis" href="#contact">Kontak saya</a>
+    </div>
+    <div class="potret">
+      <img src="img/lutfi.jpeg.jpeg" alt="Foto Mochammad Lutfi" width="340" height="340">
+      <span class="chip satu">HTML</span>
+      <span class="chip dua">CSS</span>
+      <span class="chip tiga">Git</span>
+    </div>
+  </section>
+
+  <div class="jalan" aria-hidden="true">
+    <p>HTML ✶ CSS ✶ Memandang dari langit ✶ HTML ✶ CSS ✶ Memandang dari langit ✶</p>
   </div>
-  <img src="img/lutfi.jpeg.jpeg" alt="Foto Mochammad Lutfi" width="400" height="400">
-</section>
-<section id="about">
-  <h2>Tentang saya</h2>
-  <p class="kotak">Saya Lutfi, mahasiswa di Universitas Pasundan. Tujuan saya adalah menjadi programmer.</p>
-</section>
-<section id="skills">
-  <h2>Keahlian</h2>
-  <ul class="skill"><li>HTML</li><li>CSS</li></ul>
-</section>
-<section id="projects">
-  <h2>Karya</h2>
-  <div class="daftar">
-    <article class="karya">
-      <img src="img/karya1.svg" alt="Tampilan Projek 1" width="480" height="300">
-      <div class="isi">
-        <h3>Projek 1</h3>
-        <p>Deskripsi singkat</p>
-        <a href="https://github.com/USERNAME/REPO1">Lihat karya</a>
+
+  <section id="about">
+    <h2>Tentang saya</h2>
+    <div class="tentang">
+      <div class="balik" tabindex="0">
+        <div class="dalam">
+          <div class="sisi"><img src="img/lutfi.jpeg.jpeg" alt="Lutfi"></div>
+          <div class="sisi belakang">
+            <p>Email<br>auralutfibdg@gmail.com</p>
+            <p>GitHub<br>heavenlylutfi</p>
+          </div>
+        </div>
       </div>
-    </article>
-    <article class="karya">
-      <img src="img/karya2.svg" alt="Tampilan Projek 2" width="480" height="300">
-      <div class="isi">
-        <h3>Projek 2</h3>
-        <p>Deskripsi singkat</p>
-        <a href="https://github.com/USERNAME/REPO2">Lihat karya</a>
-      </div>
-    </article>
-    <article class="karya">
-      <img src="img/karya3.svg" alt="Tampilan Website Portofolio" width="480" height="300">
-      <div class="isi">
-        <h3>Website Portofolio</h3>
-        <p>Website satu halaman dengan HTML dan CSS.</p>
-        <a href="https://github.com/heavenlylutfi/itw2026_project1_26304091">Lihat karya</a>
-      </div>
-    </article>
-  </div>
-</section>
-<section id="contact">
-  <h2>Kontak</h2>
-  <form class="kotak" action="mailto:auralutfibdg@gmail.com" method="post" enctype="text/plain">
-    <label for="nama">Nama</label>
-    <input type="text" id="nama" name="nama" required>
-    <label for="email">Email</label>
-    <input type="email" id="email" name="email" required>
-    <label for="pesan">Pesan</label>
-    <textarea id="pesan" name="pesan" rows="5" required></textarea>
-    <button class="tombol" type="submit">Kirim pesan</button>
-  </form>
-  <p><a href="mailto:auralutfibdg@gmail.com">auralutfibdg@gmail.com</a></p>
-</section>
+      <p>Saya Mochammad Lutfi, mahasiswa di Universitas Pasundan. Tujuan saya adalah menjadi programmer.</p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Keahlian</h2>
+    <ul class="skill"><li>HTML</li><li>CSS</li><li>Git</li></ul>
+  </section>
+
+  <section id="projects">
+    <h2>Karya terbaru</h2>
+    <div class="daftar">
+      <article class="karya">
+        <div class="bingkai oranye"><img src="img/technova.png" alt="Tampilan Projek 1" width="480" height="300"></div>
+        <div class="isi">
+          <h3>Projek 1</h3>
+          <p>Deskripsi singkat</p>
+          <a href="https://github.com/heavenlylutfi/techno">Lihat karya</a>
+        </div>
+      </article>
+      <article class="karya">
+        <div class="bingkai biru"><img src="img/mamat.png" alt="Tampilan Projek 2" width="480" height="300"></div>
+        <div class="isi">
+          <h3>Projek 2</h3>
+          <p>Deskripsi singkat</p>
+          <a href="https://jembatan.andrixlab.codes/">Lihat karya</a>
+        </div>
+      </article>
+      <article class="karya">
+        <div class="bingkai pink"><img src="img/Untitled.png" alt="Tampilan Website Portofolio" width="480" height="300"></div>
+        <div class="isi">
+          <h3>Website Portofolio</h3>
+          <p>Website satu halaman dengan HTML dan CSS.</p>
+          <a href="https://aboutmelutfi.netlify.app/">Lihat karya</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Kontak</h2>
+    <form class="kotak" action="mailto:auralutfibdg@gmail.com" method="post" enctype="text/plain">
+      <label for="nama">Nama</label>
+      <input type="text" id="nama" name="nama" required>
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required>
+      <label for="pesan">Pesan</label>
+      <textarea id="pesan" name="pesan" rows="5" required></textarea>
+      <button class="tombol" type="submit">Kirim pesan</button>
+    </form>
+    <p><a href="mailto:auralutfibdg@gmail.com">auralutfibdg@gmail.com</a></p>
+  </section>
 </main>
 <footer><p>© 2026 Mochammad Lutfi</p></footer>
 </body>
